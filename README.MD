@@ -194,7 +194,7 @@ task-management-api/
 
 ## Author
 
-- **Your Name** - [GitHub](https://github.com/iamirrd)
+
 - **Email:** amirkakavand82@gmail.com
 
 ---
